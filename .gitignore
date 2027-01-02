@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+# keine Projekt-ZIPs ins Repository (enthalten oft .env und .venv)
+*.zip

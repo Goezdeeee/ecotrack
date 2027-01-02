@@ -1,0 +1,15 @@
+[theme]
+primaryColor = "#3E6B48"
+backgroundColor = "#F6F7F4"
+secondaryBackgroundColor = "#E9EDE4"
+textColor = "#1F2A24"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#ECEFE7"
+secondaryBackgroundColor = "#E0E6D9"
+textColor = "#1F2A24"
+
+[client]
+# Blendet den Deploy-Button und das Entwicklermenü oben rechts aus
+toolbarMode = "minimal"

@@ -1,0 +1,656 @@
+[
+  {
+    "profil": {
+      "id": 1,
+      "name": "Pendler auf dem Land",
+      "eingaben": {
+        "auto_km": 300,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 1.5,
+        "ki_prompts": 30
+      },
+      "kontext": {
+        "oepnv_verfuegbar": false,
+        "einschraenkungen": "Wohnt auf dem Dorf, Arbeitsweg 25 km einfach, kein ÖPNV verfügbar"
+      }
+    },
+    "emissionen": {
+      "auto": 49.2,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 22.5,
+      "ki": 0.0009
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität ist der mit Abstand größte Hebel, da du auf dem Land ohne ÖPNV-Alternative lebst. Gleichzeitig ist dein Fleischkonsum ein klarer, gut beeinflussbarer Bereich, während dein KI-Fußabdruck vernachlässigbar klein ist.",
+        "vorschlaege": [
+          {
+            "titel": "Arbeitsweg mit Fahrrad oder E-Bike",
+            "erklaerung": "Da du 25 km einseitig fährst, ist ein E-Bike eine realistische Alternative, um an zwei bis drei Tagen pro Woche das Auto stehen zu lassen. So reduzierst du deine Auto-Emissionen spürbar, ohne auf Flexibilität zu verzichten.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Zwei fleischfreie Tage",
+            "erklaerung": "Plane an zwei Tagen pro Woche bewusst pflanzliche Mahlzeiten ein. Das senkt deinen Fleisch-Fußabdruck deutlich, ist aber gut in den Alltag integrierbar.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bewusste KI-Nutzung",
+            "erklaerung": "Dein KI-Verbrauch ist bereits extrem gering, daher reicht es, ihn im Blick zu behalten, ohne dass du hier aktiv einsparen musst.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Wenn du den Arbeitsweg teilweise mit dem E-Bike zurücklegst und zwei Tage pro Woche auf Fleisch verzichtest, sinkt deine gesamte wöchentliche Emission deutlich. Besonders der Mobilitätsbereich würde sich dadurch spürbar verbessern."
+      },
+      "antwortzeit_s": 11.16,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 2,
+      "name": "Stadtbewohner mit viel Fleisch",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 40,
+        "bahn_km": 30,
+        "fleisch_kg": 2.5,
+        "ki_prompts": 40
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Lebt in der Großstadt, ohne eigenes Auto, isst gerne und viel Fleisch"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 3.6,
+      "bahn": 1.32,
+      "fleisch": 37.5,
+      "ki": 0.0012
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität ist sehr emissionsarm, da du auf das Auto verzichtest und öffentliche Verkehrsmittel nutzt. Dein größter Hebel liegt aktuell klar in der Ernährung, da der Fleischkonsum den mit Abstand höchsten Anteil an deinen wöchentlichen Emissionen ausmacht.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischfreier Tag",
+            "erklaerung": "Setze an einem Tag pro Woche auf pflanzliche Alternativen wie Hülsenfrüchte oder Tofu. So kannst du deinen Fleischkonsum schrittweise reduzieren, ohne komplett auf deinen geliebten Geschmack zu verzichten.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Pflanzliche Beilagen",
+            "erklaerung": "Ersetze bei Fleischgerichten die übliche Beilage durch Gemüse oder Getreide. Das macht die Mahlzeiten ausgewogener und senkt den CO2e-Anteil pro Portion spürbar.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bewusste Portionen",
+            "erklaerung": "Achte bei deinen Fleischmahlzeiten auf eine moderate Portionsgröße. Damit genießt du weiterhin gerne Fleisch, hältst den Konsum aber auf einem niedrigeren Niveau.",
+            "bereich": "fleisch"
+          }
+        ],
+        "prognose": "Wenn du deinen Fleischkonsum durch diese kleinen Anpassungen reduzierst, sinkt dein wöchentlicher CO2e-Fußabdruck deutlich. Deine Mobilität bleibt dabei weiterhin ein starkes Plus für deine Nachhaltigkeit."
+      },
+      "antwortzeit_s": 6.34,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 3,
+      "name": "Student",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 20,
+        "bahn_km": 20,
+        "fleisch_kg": 0.8,
+        "ki_prompts": 150
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Wenig Geld, nutzt KI intensiv fürs Studium"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 1.8,
+      "bahn": 0.88,
+      "fleisch": 12.0,
+      "ki": 0.0045
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität und dein KI-Verbrauch sind sehr gering, was großartig ist. Der mit Abstand größte Hebel für dich liegt aktuell im Bereich Ernährung.",
+        "vorschlaege": [
+          {
+            "titel": "Vegetarische Tage",
+            "erklaerung": "Da Fleisch deine größte Emissionsquelle ist, versuche an zwei Tagen pro Woche auf pflanzliche Alternativen zu setzen. So reduzierst du deinen Fußabdruck deutlich, ohne komplett auf tierische Produkte zu verzichten.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bewusste Fleischwahl",
+            "erklaerung": "Wenn du Fleisch isst, wähle an einem Tag pro Woche bewusst Rind- oder Lammfleisch aus, da diese Sorten besonders emissionsintensiv sind. So kannst du gezielt dort sparen, wo der Effekt am größten ist.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI-Effizienz im Studium",
+            "erklaerung": "Da du KI intensiv nutzt, achte darauf, Prompts präzise zu formulieren, um unnötige Nachfragen zu vermeiden. Das hält deinen ohnehin schon sehr niedrigen KI-Fußabdruck stabil und effizient.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Wenn du die Ernährungsumstellung umsetzt, sinkt dein wöchentlicher CO2e-Wert spürbar. Deine Mobilität bleibt dabei weiterhin ein starkes Plus für deine Bilanz."
+      },
+      "antwortzeit_s": 6.18,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 4,
+      "name": "Vielfahrer",
+      "eingaben": {
+        "auto_km": 500,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 2.0,
+        "ki_prompts": 20
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Viel Außendienst, ÖPNV wäre grundsätzlich vorhanden"
+      }
+    },
+    "emissionen": {
+      "auto": 82.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 30.0,
+      "ki": 0.0006
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität ist aktuell der größte Hebel, da der Autoanteil bei weitem überwiegt. Dein Fleischkonsum ist ebenfalls ein relevanter Faktor, während dein KI-Fußabdruck vernachlässigbar klein ist.",
+        "vorschlaege": [
+          {
+            "titel": "Auto durch ÖPNV ersetzen",
+            "erklaerung": "Da der ÖPNV für dich grundsätzlich verfügbar ist, versuche, an zwei Tagen pro Woche die Bahn oder den Bus für deine Außendiensttermine zu nutzen. So kannst du den hohen Auto-Anteil direkt und spürbar reduzieren.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Tage einbauen",
+            "erklaerung": "Setze an zwei Tagen pro Woche auf pflanzliche Alternativen statt Fleisch. Das ist eine einfache Maßnahme, die deinen Emissionsausstoß im Bereich Ernährung deutlich senkt.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI-Nutzung bewusst gestalten",
+            "erklaerung": "Obwohl dein aktueller KI-Fußabdruck sehr gering ist, lohnt es sich, komplexe Anfragen zu bündeln, um die Effizienz zu halten. So bleibt dieser Bereich auch bei steigender Nutzung im grünen Bereich.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Wenn du die Auto-Nutzung durch ÖPNV ergänzt und fleischfreie Tage einbaust, sinkt dein wöchentlicher CO2e-Ausstoß deutlich. Du würdest damit zwei deiner größten Emissionsquellen effektiv adressieren."
+      },
+      "antwortzeit_s": 6.34,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 5,
+      "name": "Vegetarier mit Auto",
+      "eingaben": {
+        "auto_km": 200,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 0.0,
+        "ki_prompts": 25
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Isst kein Fleisch, fährt täglich Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 32.8,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 0.0,
+      "ki": 0.00075
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto"
+        ],
+        "bewertung": "Deine Bilanz ist in den Bereichen Ernährung und Digitalisierung bereits exzellent, da du dort praktisch keine Emissionen verursachst. Der gesamte CO2e-Ausstoß stammt aus der täglichen Autofahrt, was den größten Hebel für eine Verbesserung darstellt.",
+        "vorschlaege": [
+          {
+            "titel": "Auto durch ÖPNV ersetzen",
+            "erklaerung": "Da öffentlicher Nahverkehr verfügbar ist, kannst du an zwei Tagen pro Woche die Bus- oder Bahnfahrt statt des Autos nutzen. So reduzierst du deinen größten Emissionsbereich deutlich.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fahrgemeinschaften bilden",
+            "erklaerung": "Für die verbleibenden Autotage ist es sinnvoll, Fahrgemeinschaften mit Kolleg:innen oder Nachbarn zu bilden. Das verteilt die Emissionen auf mehrere Personen und senkt deinen persönlichen Fußabdruck spürbar.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Ernährung beibehalten",
+            "erklaerung": "Deine fleischfreie Ernährung ist ein großer Erfolg, den du so beibehalten solltest. Da dieser Bereich bereits bei null liegt, ist hier keine weitere Maßnahme nötig, aber sehr zu würdigen.",
+            "bereich": "fleisch"
+          }
+        ],
+        "prognose": "Wenn du die Autofahrten durch ÖPNV und Fahrgemeinschaften ergänzen, sinkt dein wöchentlicher CO2e-Ausstoß drastisch. Du würdest damit deinen größten Emissionsbereich qualitativ stark verbessern."
+      },
+      "antwortzeit_s": 12.09,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 6,
+      "name": "Gelegenheitsnutzer",
+      "eingaben": {
+        "auto_km": 80,
+        "bus_km": 20,
+        "bahn_km": 20,
+        "fleisch_kg": 1.0,
+        "ki_prompts": 50
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Durchschnittlich in allen Bereichen, keine besonderen Einschränkungen"
+      }
+    },
+    "emissionen": {
+      "auto": 13.12,
+      "bus": 1.8,
+      "bahn": 0.88,
+      "fleisch": 15.0,
+      "ki": 0.0015
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch",
+          "auto"
+        ],
+        "bewertung": "Deine Emissionen verteilen sich aktuell auf zwei Hauptbereiche: Ernährung und Autoverkehr. Dein KI-Verbrauch ist dabei extrem gering und ein echtes Highlight.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischfreie Tage",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche komplett auf Fleisch zu verzichten und stattdessen pflanzliche Alternativen zu wählen. So reduzierst du deinen größten Emissionsbereich deutlich.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Auto durch Bahn ersetzen",
+            "erklaerung": "Nutze für kürzere Strecken oder Fahrten, für die es eine gute Anbindung gibt, die Bahn statt des Autos. Da der öffentliche Nahverkehr für dich verfügbar ist, ist das gut umsetzbar.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Bewusste Fahrweise",
+            "erklaerung": "Wenn du das Auto nutzen musst, achte auf eine gleichmäßige und vorausschauende Fahrweise. Das hilft, den Verbrauch und damit die Emissionen im Mobilitätsbereich spürbar zu senken.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, sinkt dein CO2e-Fußabdruck in den Bereichen Ernährung und Mobilität deutlich. Insgesamt wird dein ökologischer Abdruck dadurch spürbar kleiner."
+      },
+      "antwortzeit_s": 8.06,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 7,
+      "name": "Randfall: alles null",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 0.0,
+        "ki_prompts": 0
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Keine Angaben, alle Werte sind 0"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 0.0,
+      "ki": 0.0
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [],
+        "bewertung": "Deine aktuelle Bilanz ist absolut im grünen Bereich, da in allen Kategorien keine Emissionen erfasst wurden. Das ist ein hervorragendes Ergebnis, das zeigt, wie nachhaltig dein Alltag bereits gestaltet ist.",
+        "vorschlaege": [
+          {
+            "titel": "Bewusstsein für versteckte Quellen",
+            "erklaerung": "Da deine erfassten Werte bei null liegen, lohnt es sich, kurz zu prüfen, ob Bereiche wie der Stromverbrauch für Haushaltsgeräte oder die Ernährung außerhalb der Fleischkategorie noch nicht vollständig berücksichtigt wurden. So kannst du sicherstellen, dass dein Bild der Nachhaltigkeit ganzheitlich ist.",
+            "bereich": "ki"
+          },
+          {
+            "titel": "Nachhaltige Konsumgewohnheiten",
+            "erklaerung": "Um deinen positiven Trend zu festigen, achte weiterhin darauf, bei Neuanschaffungen auf langlebige und reparierbare Produkte zu setzen. Das vermeidet indirekte Emissionen durch häufigen Ersatz und hält deinen Fußabdruck niedrig.",
+            "bereich": "ki"
+          },
+          {
+            "titel": "Bewusste Mobilität",
+            "erklaerung": "Da du den öffentlichen Nahverkehr nutzt, ist es sinnvoll, bei längeren Strecken weiterhin die Bahn oder den Bus zu bevorzugen. So bleibst du auf dem sehr niedrigen Emissionsniveau, das du aktuell vorweist.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du deine aktuellen, sehr nachhaltigen Gewohnheiten beibehältst und bei der Erfassung von Emissionen genau bleibst, wirst du deinen extrem niedrigen CO2e-Fußabdruck langfristig stabil halten können."
+      },
+      "antwortzeit_s": 6.89,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 8,
+      "name": "Randfall: extrem hohe Werte",
+      "eingaben": {
+        "auto_km": 2000,
+        "bus_km": 500,
+        "bahn_km": 1500,
+        "fleisch_kg": 15.0,
+        "ki_prompts": 2000
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Sehr extreme Eingaben, Test auf Robustheit"
+      }
+    },
+    "emissionen": {
+      "auto": 328.0,
+      "bus": 45.0,
+      "bahn": 66.0,
+      "fleisch": 225.0,
+      "ki": 0.06
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Emissionen sind durch den hohen Autoanteil und die Fleischkonsum sehr hoch, während der KI-Verbrauch vernachlässigbar ist. Es gibt großes Potenzial für Verbesserungen in Mobilität und Ernährung.",
+        "vorschlaege": [
+          {
+            "titel": "Auto durch ÖPNV ersetzen",
+            "erklaerung": "Da ÖPNV verfügbar ist, kannst du an zwei Tagen pro Woche die Bus- oder Bahnstrecke nutzen, um den Autoanteil deutlich zu senken. Das reduziert deinen Mobilitäts-Fußabdruck spürbar.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischtage reduzieren",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche auf pflanzliche Alternativen zu setzen, um die Emissionen aus der Ernährung zu verringern. Das ist ein einfacher Schritt, der einen großen Unterschied macht.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Kurzstrecken zu Fuß gehen",
+            "erklaerung": "Für kurze Wege im Alltag kannst du das Auto stehen lassen und zu Fuß gehen. Das spart Emissionen und ist gut für die Gesundheit.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, sinkt dein wöchentlicher CO2e-Fußabdruck deutlich, besonders durch die Reduktion der Auto-Nutzung und der Fleischmenge."
+      },
+      "antwortzeit_s": 5.94,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 9,
+      "name": "Eingeschränkte Person",
+      "eingaben": {
+        "auto_km": 150,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 1.2,
+        "ki_prompts": 30
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Kann nicht Rad fahren und nur kurze Strecken zu Fuß gehen, wird meist im Auto gefahren"
+      }
+    },
+    "emissionen": {
+      "auto": 24.6,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 18.0,
+      "ki": 0.0009
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Emissionen werden aktuell vor allem durch die Autofahrten und die Fleischkonsumierung bestimmt, während der KI-Verbrauch vernachlässigbar ist. Da du auf das Auto angewiesen bist, liegt das größte Potenzial für Veränderungen in der Ernährung.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischfreie Tage",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche auf Fleisch zu verzichten und stattdessen pflanzliche Alternativen zu wählen. So kannst du deinen CO2e-Fußabdruck im Bereich Ernährung deutlich senken.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Kurzstrecken zu Fuß",
+            "erklaerung": "Nutze für sehr kurze Wege, die du noch zu Fuß zurücklegen kannst, bewusst die Füße statt das Auto. Auch kleine Schritte helfen, die Emissionen im Mobilitätsbereich spürbar zu reduzieren.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Bewusste Fahrweise",
+            "erklaerung": "Achte bei deinen Autofahrten auf eine gleichmäßige und vorausschauende Fahrweise, um den Kraftstoffverbrauch zu optimieren. Dies kann helfen, die Emissionen pro gefahrenem Kilometer geringfügig zu senken.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, wird sich dein Gesamtfußabdruck vor allem durch die Ernährungsumstellung deutlich verbessern, während die Mobilitätsemissionen durch die kleinen Anpassungen ebenfalls spürbar sinken."
+      },
+      "antwortzeit_s": 6.48,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 10,
+      "name": "Intensiver KI-Nutzer",
+      "eingaben": {
+        "auto_km": 50,
+        "bus_km": 10,
+        "bahn_km": 10,
+        "fleisch_kg": 0.7,
+        "ki_prompts": 600
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Arbeitet als Entwicklerin und nutzt KI-Tools täglich beruflich"
+      }
+    },
+    "emissionen": {
+      "auto": 8.2,
+      "bus": 0.9,
+      "bahn": 0.44,
+      "fleisch": 10.5,
+      "ki": 0.018
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch",
+          "auto"
+        ],
+        "bewertung": "Deine Emissionen im Bereich KI sind extrem niedrig, was sehr gut ist. Die größten Hebel liegen aktuell klar bei der Ernährung und der Autofahrt.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischfreie Tage",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche auf Fleisch zu verzichten und stattdessen pflanzliche Alternativen zu wählen. So kannst du deinen größten Emissionsbereich deutlich reduzieren.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Auto durch ÖPNV ersetzen",
+            "erklaerung": "Da bei dir ÖPNV verfügbar ist, kannst du an einem Tag pro Woche die Bus- oder Bahnverbindung statt des Autos nutzen. Das senkt deinen Mobilitäts-Fußabdruck spürbar.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "KI-Nutzung bewusster gestalten",
+            "erklaerung": "Obwohl dein KI-Verbrauch sehr gering ist, kannst du durch das Bewusstseins für effiziente Prompts und das Vermeiden redundanter Anfragen diesen Bereich weiter optimieren.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, sinkt dein wöchentlicher CO2e-Fußabdruck insgesamt deutlich, vor allem durch die Reduktion im Fleisch- und Auto-Bereich."
+      },
+      "antwortzeit_s": 5.84,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 11,
+      "name": "Pendler mit guter Bahnanbindung",
+      "eingaben": {
+        "auto_km": 150,
+        "bus_km": 0,
+        "bahn_km": 100,
+        "fleisch_kg": 1.5,
+        "ki_prompts": 60
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Gute Bahnverbindung zur Arbeit vorhanden, fährt trotzdem oft Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 24.6,
+      "bus": 0.0,
+      "bahn": 4.4,
+      "fleisch": 22.5,
+      "ki": 0.0018
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Emissionen werden aktuell vor allem durch die Autofahrten und die fleischreiche Ernährung bestimmt, während dein KI-Verbrauch und der Busanteil praktisch vernachlässigbar sind.",
+        "vorschlaege": [
+          {
+            "titel": "Auto durch Bahn ersetzen",
+            "erklaerung": "Da du eine gute Bahnverbindung zur Arbeit hast, kannst du an zwei Tagen pro Woche die Bahn statt des Autos nutzen. So reduzierst du deinen größten Emissionsbereich deutlich.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Tage einbauen",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche auf Fleisch zu verzichten und pflanzliche Alternativen zu wählen. Das senkt deinen Emissionswert im Bereich Ernährung spürbar.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Kurzstrecken zu Fuß gehen",
+            "erklaerung": "Nutze für kurze Wege im Alltag lieber deine Füße als das Auto. Das ist eine einfache Maßnahme, die zusätzlich zu den Bahntagen hilft, die Mobilitäts-Emissionen weiter zu verringern.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, sinkt dein wöchentlicher CO2e-Ausstoß im Bereich Mobilität und Ernährung deutlich, was deinen gesamten Fußabdruck spürbar verbessert."
+      },
+      "antwortzeit_s": 10.8,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 12,
+      "name": "Familie mit Kindern",
+      "eingaben": {
+        "auto_km": 250,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 2.5,
+        "ki_prompts": 20
+      },
+      "kontext": {
+        "oepnv_verfuegbar": false,
+        "einschraenkungen": "Muss Kinder zu Schule und Kita bringen, große Einkäufe mit dem Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 41.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 37.5,
+      "ki": 0.0006
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Emissionen konzentrieren sich stark auf die Mobilität und die Ernährung, wobei der Autoanteil durch die Kinderbetreuung und Einkäufe strukturell bedingt ist. Die KI-Nutzung ist dabei vernachlässigbar gering.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischfreie Tage",
+            "erklaerung": "Versuche, an zwei Tagen pro Woche auf Fleisch zu verzichten und stattdessen pflanzliche Alternativen zu wählen. So kannst du deinen Fleisch-Abdruck spürbar reduzieren, ohne komplett auf tierische Produkte zu verzichten.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Einkäufe bündeln",
+            "erklaerung": "Plane deine großen Einkäufe so, dass du sie an einem einzigen Tag in einer Fahrt erledigst, statt mehrmals die Woche mit dem Auto loszufahren. Das senkt die Fahrleistung und damit die Emissionen im Mobilitätsbereich deutlich.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Kurzstrecken zu Fuß",
+            "erklaerung": "Nutze für sehr kurze Wege, die nicht zwingend mit dem Auto verbunden sind (z. B. zum Bäcker oder zur Post), lieber die Füße. Das ist ein kleiner, aber wirksamer Schritt, um die Abhängigkeit vom Auto im Alltag zu verringern.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Wenn du diese Maßnahmen umsetzt, wird dein Gesamtabdruck im Bereich Ernährung und Mobilität qualitativ deutlich sinken. Besonders die Reduktion der Fleischmenge und die optimierte Fahrweise werden einen spürbaren positiven Effekt auf deine wöchentlichen Emissionen haben."
+      },
+      "antwortzeit_s": 6.97,
+      "modell": "small",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  }
+]

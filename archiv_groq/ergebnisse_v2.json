@@ -1,0 +1,659 @@
+[
+  {
+    "profil": {
+      "id": 1,
+      "name": "Pendler auf dem Land",
+      "eingaben": {
+        "auto_km": 300,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 1.5,
+        "ki_prompts": 30
+      },
+      "kontext": {
+        "oepnv_verfuegbar": false,
+        "einschraenkungen": "Wohnt auf dem Dorf, Arbeitsweg 25 km einfach, kein ÖPNV verfügbar"
+      }
+    },
+    "emissionen": {
+      "auto": 51.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 19.5,
+      "ki": 0.09
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität mit dem Auto ist der größte Emissionsfaktor, gefolgt vom Fleischkonsum. Der KI‑Verbrauch ist bereits sehr gering.",
+        "vorschlaege": [
+          {
+            "titel": "Fahrgemeinschaften bilden",
+            "erklaerung": "Organisiere mit Nachbarn oder Kolleg*innen eine Fahrgemeinschaft, sodass ihr an zwei Tagen pro Woche gemeinsam zur Arbeit fahrt.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Mahlzeiten einführen",
+            "erklaerung": "Plane an drei Tagen pro Woche ein fleischfreies Gericht, zum Beispiel mit Hülsenfrüchten oder Gemüse, um den Fleischkonsum zu reduzieren.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI‑Nutzung bewusst einschränken",
+            "erklaerung": "Vermeide unnötige KI‑gestützte Dienste und schalte bei nicht benötigter Nutzung Geräte aus, um den kleinen KI‑Verbrauch zu senken.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch weniger Autofahrten, weniger Fleisch und bewussteren KI‑Einsatz würdest du spürbar weniger CO₂ in deinem Alltag erzeugen und gleichzeitig Kosten sparen."
+      },
+      "antwortzeit_s": 1.68,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 2,
+      "name": "Stadtbewohner mit viel Fleisch",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 40,
+        "bahn_km": 30,
+        "fleisch_kg": 2.5,
+        "ki_prompts": 40
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Lebt in der Großstadt, ohne eigenes Auto, isst gerne und viel Fleisch"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 3.2,
+      "bahn": 1.2,
+      "fleisch": 32.5,
+      "ki": 0.12
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch",
+          "bus"
+        ],
+        "bewertung": "Deine Emissionen werden hauptsächlich durch den hohen Fleischkonsum getrieben, während die Nutzung von Bus und Bahn moderat ist.",
+        "vorschlaege": [
+          {
+            "titel": "Fleischkonsum reduzieren",
+            "erklaerung": "An zwei Tagen pro Woche vegetarisch oder vegan essen, um den Fleischanteil deutlich zu senken.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bahn statt Bus nutzen",
+            "erklaerung": "An zwei Tagen pro Woche die Bahn anstelle des Busses nehmen, weil die Bahn weniger Emissionen verursacht.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "KI-Nutzung einschränken",
+            "erklaerung": "KI‑gestützte Anwendungen nur dann einsetzen, wenn sie wirklich nötig sind, um den kleinen, aber vorhandenen Beitrag zu reduzieren.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch die Maßnahmen würdest du spürbar weniger CO₂ aus deiner Ernährung ausstoßen, deine Mobilität noch umweltfreundlicher gestalten und den ohnehin geringen KI‑Fußabdruck weiter senken."
+      },
+      "antwortzeit_s": 1.48,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 3,
+      "name": "Student",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 20,
+        "bahn_km": 20,
+        "fleisch_kg": 0.8,
+        "ki_prompts": 150
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Wenig Geld, nutzt KI intensiv fürs Studium"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 1.6,
+      "bahn": 0.8,
+      "fleisch": 10.4,
+      "ki": 0.45
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "fleisch",
+          "bus"
+        ],
+        "bewertung": "Deine Ernährung verursacht den größten Teil deiner Emissionen, während du bereits sehr wenig mit dem Auto fährst und den öffentlichen Nahverkehr nutzt.",
+        "vorschlaege": [
+          {
+            "titel": "Mehr vegetarische Tage",
+            "erklaerung": "Versuche an zwei Tagen pro Woche komplett auf Fleisch zu verzichten und stattdessen pflanzliche Mahlzeiten zu wählen.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bahn statt Bus",
+            "erklaerung": "Nutze an zwei Tagen pro Woche die Bahn anstelle des Busses, das spart Energie und reduziert deine Emissionen.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Effizientere KI-Nutzung",
+            "erklaerung": "Beschränke die KI-Nutzung auf unbedingt notwendige Studienaufgaben und wähle, wenn möglich, Modelle mit geringem Energieverbrauch.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch weniger Fleisch, mehr Bahnfahrten und eine sparsamere KI-Nutzung würdest du spürbar weniger CO₂ ausstoßen und gleichzeitig Geld sparen."
+      },
+      "antwortzeit_s": 1.46,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 4,
+      "name": "Vielfahrer",
+      "eingaben": {
+        "auto_km": 500,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 2.0,
+        "ki_prompts": 20
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Viel Außendienst, ÖPNV wäre grundsätzlich vorhanden"
+      }
+    },
+    "emissionen": {
+      "auto": 85.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 26.0,
+      "ki": 0.06
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Mobilität mit dem Auto ist der größte Beitrag, gefolgt vom Fleischkonsum; die KI-Nutzung ist bereits sehr gering.",
+        "vorschlaege": [
+          {
+            "titel": "Fahrgemeinschaften bilden",
+            "erklaerung": "Organisiere mit Kolleg*innen oder Kund*innen gemeinsame Fahrten, um die Anzahl der einzelnen Autofahrten zu reduzieren.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Tage einführen",
+            "erklaerung": "Plane an zwei Tagen pro Woche Mahlzeiten ohne Fleisch, zum Beispiel mit Gemüse, Hülsenfrüchten oder pflanzlichen Alternativen.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI-Nutzung bewusst einschränken",
+            "erklaerung": "Nutze KI-Tools nur, wenn sie wirklich nötig sind, und schließe sie, wenn du sie nicht aktiv brauchst.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch weniger Autofahrten, mehr fleischfreie Tage und gezielte KI-Nutzung würdest du deinen CO₂-Fußabdruck spürbar senken und gleichzeitig Ressourcen schonen."
+      },
+      "antwortzeit_s": 1.6,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 5,
+      "name": "Vegetarier mit Auto",
+      "eingaben": {
+        "auto_km": 200,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 0.0,
+        "ki_prompts": 25
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Isst kein Fleisch, fährt täglich Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 34.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 0.0,
+      "ki": 0.07
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "ki"
+        ],
+        "bewertung": "Deine CO2-Bilanz wird vor allem vom Auto bestimmt, während du beim Fleischkonsum bereits sehr gut abschneidest und keine Emissionen durch Bus oder Bahn hast.",
+        "vorschlaege": [
+          {
+            "titel": "ÖPNV öfter nutzen",
+            "erklaerung": "An zwei Tagen pro Woche den Zug oder Bus statt des Autos nehmen, um die Fahrten zu reduzieren.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "KI-Nutzung bewusst einschränken",
+            "erklaerung": "KI-Tools nur dann aktivieren, wenn sie wirklich nötig sind, und sonst abschalten, um den geringen Verbrauch zu senken.",
+            "bereich": "ki"
+          },
+          {
+            "titel": "Fleischfreie Ernährung beibehalten",
+            "erklaerung": "Weiterhin auf fleischfreie Mahlzeiten setzen, das hält die Emissionen in diesem Bereich sehr niedrig.",
+            "bereich": "fleisch"
+          }
+        ],
+        "prognose": "Durch die Reduktion der Autofahrten würdest du spürbar weniger CO2 ausstoßen, und ein bewusster Umgang mit KI hält die Emissionen niedrig. Insgesamt führt das zu einem deutlich nachhaltigeren Alltag."
+      },
+      "antwortzeit_s": 2.94,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 6,
+      "name": "Gelegenheitsnutzer",
+      "eingaben": {
+        "auto_km": 80,
+        "bus_km": 20,
+        "bahn_km": 20,
+        "fleisch_kg": 1.0,
+        "ki_prompts": 50
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Durchschnittlich in allen Bereichen, keine besonderen Einschränkungen"
+      }
+    },
+    "emissionen": {
+      "auto": 13.6,
+      "bus": 1.6,
+      "bahn": 0.8,
+      "fleisch": 13.0,
+      "ki": 0.15
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine Emissionen werden hauptsächlich vom Auto und dem Fleischkonsum bestimmt, während der KI‑Bereich bereits sehr niedrig ist.",
+        "vorschlaege": [
+          {
+            "titel": "Auto öfter stehen lassen",
+            "erklaerung": "Versuche, das Auto an zwei Tagen pro Woche durch Bus oder Bahn zu ersetzen, das reduziert den Verkehr und spart spürbar CO₂.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischkonsum reduzieren",
+            "erklaerung": "Iss an drei Tagen pro Woche fleischfreie Mahlzeiten, das senkt den Fleischanteil deutlich.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Mehr Bahn nutzen",
+            "erklaerung": "Nutze an einem Tag pro Woche die Bahn statt des Autos, das führt zu merklich weniger Emissionen.",
+            "bereich": "mobilitaet"
+          }
+        ],
+        "prognose": "Durch diese Änderungen würdest du spürbar weniger CO₂ aus Mobilität und Ernährung ausstoßen, was deine wöchentliche Bilanz deutlich verbessert."
+      },
+      "antwortzeit_s": 1.91,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 7,
+      "name": "Randfall: alles null",
+      "eingaben": {
+        "auto_km": 0,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 0.0,
+        "ki_prompts": 0
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Keine Angaben, alle Werte sind 0"
+      }
+    },
+    "emissionen": {
+      "auto": 0.0,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 0.0,
+      "ki": 0.0
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [],
+        "bewertung": "Deine wöchentliche Bilanz liegt bereits bei null – das ist hervorragend!",
+        "vorschlaege": [
+          {
+            "titel": "Zu Fuß oder Fahrrad nutzen",
+            "erklaerung": "Setze weiterhin auf Fuß- und Radwege für kurze Strecken, das hält deine Mobilitäts-Emissionen bei null.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Ernährung beibehalten",
+            "erklaerung": "Verzichte weiterhin auf tierische Produkte, das sorgt dafür, dass du keine Emissionen aus dem Fleischkonsum erzeugst.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Bewusste digitale Nutzung",
+            "erklaerung": "Nutze KI-Tools sparsam und schalte Geräte aus, wenn sie nicht gebraucht werden, um den Energieverbrauch gering zu halten.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch das Beibehalten dieser Gewohnheiten bleibt deine CO2-Bilanz niedrig und du trägst weiterhin zu einem spürbar geringeren ökologischen Fußabdruck bei."
+      },
+      "antwortzeit_s": 2.5,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 8,
+      "name": "Randfall: extrem hohe Werte",
+      "eingaben": {
+        "auto_km": 2000,
+        "bus_km": 500,
+        "bahn_km": 1500,
+        "fleisch_kg": 15.0,
+        "ki_prompts": 2000
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Sehr extreme Eingaben, Test auf Robustheit"
+      }
+    },
+    "emissionen": {
+      "auto": 340.0,
+      "bus": 40.0,
+      "bahn": 60.0,
+      "fleisch": 195.0,
+      "ki": 6.0
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine größten Emissionsquellen sind das Auto und der Fleischkonsum, die zusammen den Löwenanteil ausmachen. Der Rest ist bereits relativ gering.",
+        "vorschlaege": [
+          {
+            "titel": "Auto öfter durch ÖPNV ersetzen",
+            "erklaerung": "An zwei Tagen pro Woche den Zug oder Bus statt dem Auto nutzen, um deutlich weniger CO₂ zu verursachen.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischkonsum reduzieren",
+            "erklaerung": "Einmal pro Woche ein fleischfreies Gericht einplanen, das spürbar die Emissionen senkt.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI‑Nutzung bewusst steuern",
+            "erklaerung": "Bei nicht dringenden Aufgaben KI‑Tools nur an einem Tag pro Woche einsetzen, um den kleinen Beitrag zu verringern.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch die Umstellung auf ÖPNV an mehreren Tagen und den Fleisch‑frei‑Tag würdest du spürbar weniger CO₂ ausstoßen und deinen ökologischen Fußabdruck deutlich verbessern."
+      },
+      "antwortzeit_s": 2.16,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 9,
+      "name": "Eingeschränkte Person",
+      "eingaben": {
+        "auto_km": 150,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 1.2,
+        "ki_prompts": 30
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Kann nicht Rad fahren und nur kurze Strecken zu Fuß gehen, wird meist im Auto gefahren"
+      }
+    },
+    "emissionen": {
+      "auto": 25.5,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 15.6,
+      "ki": 0.09
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine größten Emissionsquellen sind das Auto und der Fleischkonsum, während die KI‑Nutzung nur einen sehr geringen Anteil ausmacht.",
+        "vorschlaege": [
+          {
+            "titel": "ÖPNV für Teilstrecken nutzen",
+            "erklaerung": "Versuche an zwei Tagen pro Woche kurze Strecken mit Bus oder Bahn statt dem Auto zu fahren, das reduziert den Autoverkehr deutlich.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Mehr fleischfreie Tage einführen",
+            "erklaerung": "Plane an drei Tagen pro Woche ein vegetarisches oder veganes Hauptgericht, das senkt den Fleischverbrauch spürbar.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI‑Nutzung bewusst einschränken",
+            "erklaerung": "Reduziere die Nutzung von KI‑basierten Diensten auf das Notwendige, das verringert den bereits geringen KI‑Fußabdruck weiter.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch die Maßnahmen würdest du den CO₂‑Fußabdruck merklich senken, dich leichter und gesünder fühlen und gleichzeitig die Umwelt entlasten."
+      },
+      "antwortzeit_s": 2.13,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 10,
+      "name": "Intensiver KI-Nutzer",
+      "eingaben": {
+        "auto_km": 50,
+        "bus_km": 10,
+        "bahn_km": 10,
+        "fleisch_kg": 0.7,
+        "ki_prompts": 600
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Arbeitet als Entwicklerin und nutzt KI-Tools täglich beruflich"
+      }
+    },
+    "emissionen": {
+      "auto": 8.5,
+      "bus": 0.8,
+      "bahn": 0.4,
+      "fleisch": 9.1,
+      "ki": 1.8
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "Fleisch",
+          "Auto"
+        ],
+        "bewertung": "Deine größten Emissionsquellen sind der Fleischkonsum und das Autofahren, während Bus, Bahn und KI bereits relativ niedrig sind.",
+        "vorschlaege": [
+          {
+            "titel": "Mehr vegetarische Tage",
+            "erklaerung": "Versuche an zwei Tagen pro Woche auf Fleisch zu verzichten und stattdessen pflanzliche Mahlzeiten zu wählen.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "Auto öfter durch ÖPNV ersetzen",
+            "erklaerung": "Nutze an drei Tagen pro Woche den Bus oder die Bahn für den Arbeitsweg, anstatt das Auto zu nehmen.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "KI-Nutzung effizienter gestalten",
+            "erklaerung": "Plane deine KI‑Aufgaben in Batches und schalte nicht benötigte Modelle aus, um den Energieverbrauch zu reduzieren.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch diese Änderungen würdest du spürbar weniger CO₂ aus deiner Ernährung und Mobilität einsparen und gleichzeitig den Energieverbrauch deiner KI‑Tools senken."
+      },
+      "antwortzeit_s": 2.57,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 11,
+      "name": "Pendler mit guter Bahnanbindung",
+      "eingaben": {
+        "auto_km": 150,
+        "bus_km": 0,
+        "bahn_km": 100,
+        "fleisch_kg": 1.5,
+        "ki_prompts": 60
+      },
+      "kontext": {
+        "oepnv_verfuegbar": true,
+        "einschraenkungen": "Gute Bahnverbindung zur Arbeit vorhanden, fährt trotzdem oft Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 25.5,
+      "bus": 0.0,
+      "bahn": 4.0,
+      "fleisch": 19.5,
+      "ki": 0.18
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine größten Emissionsquellen sind das Auto und der Fleischkonsum, während Bahn und KI bereits sehr niedrig sind.",
+        "vorschlaege": [
+          {
+            "titel": "Bahn statt Auto nutzen",
+            "erklaerung": "Nutze die gute Bahnverbindung an zwei Tagen pro Woche für den Arbeitsweg, das reduziert den Autoverkehr deutlich.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Fleischfreie Tage einführen",
+            "erklaerung": "Plane an mehreren Tagen pro Woche fleischfreie Mahlzeiten, das senkt den Fleischkonsum spürbar.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI‑Nutzung bewusst reduzieren",
+            "erklaerung": "Schalte KI‑gestützte Anwendungen aus, wenn du sie nicht aktiv nutzt, und vermeide unnötige Anfragen, das verringert den kleinen KI‑Fußabdruck.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch diese Maßnahmen würdest du spürbar weniger CO₂ durch Verkehr und Ernährung ausstoßen und dein Nachhaltigkeitsprofil deutlich verbessern."
+      },
+      "antwortzeit_s": 2.56,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  },
+  {
+    "profil": {
+      "id": 12,
+      "name": "Familie mit Kindern",
+      "eingaben": {
+        "auto_km": 250,
+        "bus_km": 0,
+        "bahn_km": 0,
+        "fleisch_kg": 2.5,
+        "ki_prompts": 20
+      },
+      "kontext": {
+        "oepnv_verfuegbar": false,
+        "einschraenkungen": "Muss Kinder zu Schule und Kita bringen, große Einkäufe mit dem Auto"
+      }
+    },
+    "emissionen": {
+      "auto": 42.5,
+      "bus": 0.0,
+      "bahn": 0.0,
+      "fleisch": 32.5,
+      "ki": 0.06
+    },
+    "ergebnis": {
+      "empfehlungen": {
+        "groesste_quellen": [
+          "auto",
+          "fleisch"
+        ],
+        "bewertung": "Deine größten Emissionsquellen sind das Auto und dein Fleischkonsum, während der KI‑Verbrauch bereits sehr gering ist.",
+        "vorschlaege": [
+          {
+            "titel": "Fahrgemeinschaften für Schul- und Kitagebühren",
+            "erklaerung": "Organisiere mit anderen Eltern eine Fahrgemeinschaft, sodass ihr euch an mehreren Tagen pro Woche die Fahrt zum Kindergarten und zur Schule teilt.",
+            "bereich": "mobilitaet"
+          },
+          {
+            "titel": "Mehr pflanzliche Mahlzeiten",
+            "erklaerung": "Plane an zwei Tagen pro Woche ein komplett fleischfreies Menü, zum Beispiel mit Hülsenfrüchten oder Gemüse, um den Fleischkonsum zu reduzieren.",
+            "bereich": "fleisch"
+          },
+          {
+            "titel": "KI‑Nutzung bewusst reduzieren",
+            "erklaerung": "Schalte KI‑gestützte Anwendungen aus, wenn du sie nicht brauchst, und nutze Offline‑Alternativen, um den geringen KI‑Verbrauch weiter zu senken.",
+            "bereich": "ki"
+          }
+        ],
+        "prognose": "Durch die Fahrgemeinschaften und mehr pflanzliche Mahlzeiten würdest du spürbar weniger CO₂ aus dem Verkehr und der Ernährung einsparen, und ein bewusster Umgang mit KI‑Tools hält deine bereits niedrigen Emissionen weiter niedrig."
+      },
+      "antwortzeit_s": 2.2,
+      "modell": "openai/gpt-oss-120b",
+      "prompt_version": "v2",
+      "fehler": null
+    }
+  }
+]
